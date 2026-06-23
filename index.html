@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Coy Domesticity</title>
+  <style>
+    @font-face {
+      font-family: 'NewsreaderDisplay';
+      src: url('Fonts-WOFF2/NewsreaderDisplay-Regular.woff2') format('woff2'),
+           url('Fonts-WOFF/NewsreaderDisplay-Regular.woff') format('woff');
+      font-weight: 400;
+      font-style: normal;
+    }
+    @font-face {
+      font-family: 'NewsreaderDisplay';
+      src: url('Fonts-WOFF2/NewsreaderDisplay-Italic.woff2') format('woff2'),
+           url('Fonts-WOFF/NewsreaderDisplay-Italic.woff') format('woff');
+      font-weight: 400;
+      font-style: italic;
+    }
+
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      font-family: 'NewsreaderDisplay', serif;
+      background: #fff;
+      color: #000;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: flex-start;
+      padding-top: 25vh;
+      padding-left: 2rem;
+      padding-right: 2rem;
+    }
+
+    h1 {
+      font-size: 1.5rem;
+      font-weight: 400;
+      text-align: center;
+      margin-bottom: 5rem;
+      line-height: 1.4;
+    }
+
+    h1 em {
+      font-style: italic;
+    }
+
+    nav {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 1.8rem;
+    }
+
+    nav a {
+      font-style: italic;
+      font-size: 1.1rem;
+      color: #000;
+      text-decoration: none;
+    }
+
+    nav a:hover {
+      text-decoration: underline;
+    }
+
+    .mobile-break { display: none; }
+
+    @media (max-width: 600px) {
+      .mobile-break { display: block; }
+    }
+  </style>
+</head>
+<body>
+  <h1>Coy Domesticity: <br class="mobile-break"><em>Abodes Lensed by Faux Becoming</em></h1>
+  <nav>
+    <a href="Note - Coy Domesticity - Adam Různar - A2.pdf" target="_blank">Author's Note</a>
+    <a href="Theory - Coy Domesticity - Adam Různar - A2 - Web.pdf" target="_blank">Theoretical Research</a>
+    <a href="Design - Coy Domesticity - Adam Různar - A2 - Web.pdf" target="_blank">Design Proposal</a>
+  </nav>
+</body>
+</html>
